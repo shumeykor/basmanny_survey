@@ -1,6 +1,8 @@
 // URL опубликованного Google Apps Script уже настроен.
 // Не вставляйте пароли, OAuth-токены или секретные ключи.
 window.SURVEY_CONFIG = {
+  // Публичный ключ карты с ограничением домена shumeykor.github.io.
+  maptilerApiKey: "U2OHsrezTz7orqhfuhdq",
   endpoint: "https://script.google.com/macros/s/AKfycbxuqDfhXy3u4zBaYj_6yyTlZW0iCuUPOioMmJQP7M41wxuzTkmnFAQqxSXAwIpUSGfe/exec",
   imageryUrl: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
   labelsUrl: "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}",
