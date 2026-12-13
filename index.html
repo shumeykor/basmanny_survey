@@ -1,7 +1,26 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#243327"><title>Мой Басманный — карта личных мест</title>
+<meta name="description" content="Интерактивная карта идентичности Басманного района. Учебное исследование студентов НИУ ВШЭ.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Мой Басманный">
+<meta property="og:title" content="Идентичность Басманного района">
+<meta property="og:description" content="Отметьте любимые места и нарисуйте границы района. Учебное исследование студентов НИУ ВШЭ.">
+<meta property="og:url" content="https://shumeykor.github.io/basmanny_survey/">
+<meta property="og:image" content="https://shumeykor.github.io/basmanny_survey/preview.png">
+<meta property="og:image:secure_url" content="https://shumeykor.github.io/basmanny_survey/preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Басманный район — полиединство. Обложка учебного исследования.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Идентичность Басманного района">
+<meta name="twitter:description" content="Отметьте любимые места и нарисуйте границы района.">
+<meta name="twitter:image" content="https://shumeykor.github.io/basmanny_survey/preview.png">
+<link rel="canonical" href="https://shumeykor.github.io/basmanny_survey/">
+
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="anonymous"><link rel="stylesheet" href="style.css?v=5">
-<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script><script defer src="boundary.js"></script><script defer src="config.js?v=7"></script><script defer src="app.js?v=7"></script><style>.maptiler-credit{position:absolute;left:12px;bottom:22px;z-index:650;background:#ffffffd9;border-radius:4px;padding:3px 5px;line-height:0}.maptiler-credit img{width:85px;height:auto;display:block}.mapsection.maptiler-active .maplegend{bottom:59px}</style></head>
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script><script defer src="boundary.js"></script><script defer src="config.js?v=7"></script><script defer src="app.js?v=9"></script><style>.maptiler-credit{position:absolute;left:12px;bottom:22px;z-index:650;background:#ffffffd9;border-radius:4px;padding:3px 5px;line-height:0}.maptiler-credit img{width:85px;height:auto;display:block}.mapsection.maptiler-active .maplegend{bottom:59px}</style></head>
 <body><header><div class="brand"><div class="logo" aria-hidden="true"><i></i><i></i><i></i></div><div><div class="eyebrow">ИССЛЕДОВАНИЕ ГОРОДСКОЙ СРЕДЫ</div><h1>Мой Басманный</h1></div></div><span class="time">5–10 минут · без имени</span></header>
 <main id="mapStage"><aside class="panel"><section class="intro"><h2>Идентичность Басманного района</h2><p>Помогите исследовать район. Отметьте места, которые важны именно вам: где вы бываете, где любите есть и с чем ассоциируете Басманный. Где проходят его границы?</p><p class="muted">Учебное исследование студентов НИУ ВШЭ, курс «Брендинг городов».</p></section>
 <section id="mapTools"><h3>Выберите категорию</h3><div id="categories" role="group" aria-label="Категория отметки"><button type="button" class="cat" data-cat="food" aria-pressed="true"><span class="dot food">1</span><span><b>Гастрономия</b><small>Кафе, рестораны, бары, рынки</small></span><span class="count" id="count-food">0</span></button><button type="button" class="cat" data-cat="identity" aria-pressed="false"><span class="dot identity">2</span><span><b>Ассоциации с районом</b><small>Улицы, здания, парки, места силы</small></span><span class="count" id="count-identity">0</span></button><button type="button" class="cat" data-cat="visits" aria-pressed="false"><span class="dot visits">3</span><span><b>Где я часто бываю / бывал(а)</b><small>Работа, учеба, встречи, прогулки</small></span><span class="count" id="count-visits">0</span></button></div><p class="hint">Нажмите на карту, чтобы поставить точку. Можно отметить несколько мест в каждой категории. Места в ближайших окрестностях тоже допустимы.</p><div class="zone-tools"><h3>Границы и территории</h3><p class="muted">Обведите район так, как вы его воспринимаете, или выделите отдельную часть, зону прогулок, досуга и других интересов.</p><div class="mode-buttons"><button type="button" class="outline" id="drawDistrict">Моя граница района</button><button type="button" class="outline" id="drawZone">Внутренний район / зона</button></div><label class="consent"><input type="checkbox" id="showBoundary"> Показать административную границу района</label></div><button class="outline mobile-map" type="button" id="toMap">Перейти к карте ↓</button></section>
